@@ -1,0 +1,1 @@
+* [Documentation](https://godoc.org/github.com/macandmia/logbeat)
